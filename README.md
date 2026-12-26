@@ -17,6 +17,16 @@
 
 ## Live demonstration
 
+
+
+https://github.com/user-attachments/assets/22ac7da8-dc2e-4917-b5eb-e1ff17ff45a1
+
+
+
+
+
+
+
 ![Actual WildGuard live inference — accelerated preview](assets/live-preview.gif)
 
 [Watch the full live inference on YouTube](https://youtu.be/2hsoIEk-TMM) · [Open or download the full MP4](assets/live-inference.mp4)
